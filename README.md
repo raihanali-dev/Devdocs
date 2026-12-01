@@ -14,6 +14,7 @@ A production-quality, full-stack web application designed for software developer
 ### 📊 Main Dashboard
 - Total coding hours, problems solved, current streak
 - Active projects & completed goals overview
+  
 - Weekly productivity chart (Recharts)
 - Recent activities feed
 
