@@ -8,7 +8,6 @@ A production-quality, full-stack web application designed for software developer
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=flat-square&logo=mongodb)
 
 ---
-
 ## ✨ Features
 
 ### 📊 Main Dashboard
